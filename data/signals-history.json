@@ -1,15 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-03T05:51:29+00:00",
+  "generated_at": "2026-12-04T06:32:19+00:00",
   "window_days": 14,
   "history": {
     "price": {
       "label": "BTC price (USD)",
       "series": [
-        {
-          "date": "2026-11-20",
-          "value": 61921.36
-        },
         {
           "date": "2026-11-21",
           "value": 58817.93
@@ -63,20 +59,20 @@
           "value": 58890.49
         },
         {
-          "date": "2026-12-03",
-          "value": 57176.43
+          "date": "2026-12-04",
+          "value": 52885.58
+        },
+        {
+          "date": "2026-12-04",
+          "value": 51861.15
         }
       ],
       "source": "CoinGecko (market_chart, 14d)",
-      "timestamp": "2026-12-03T05:51:28+00:00"
+      "timestamp": "2026-12-04T06:32:18+00:00"
     },
     "dxy": {
       "label": "DXY (US Dollar Index)",
       "series": [
-        {
-          "date": "2026-11-13",
-          "value": 103.41
-        },
         {
           "date": "2026-11-16",
           "value": 103.55
@@ -127,19 +123,19 @@
         },
         {
           "date": "2026-12-03",
-          "value": 105.048
+          "value": 105.04
+        },
+        {
+          "date": "2026-12-04",
+          "value": 105.095
         }
       ],
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "timestamp": "2026-12-03T05:51:28+00:00"
+      "timestamp": "2026-12-04T06:32:18+00:00"
     },
     "volatility_30d": {
       "label": "BTC 30d realized volatility (%)",
       "series": [
-        {
-          "date": "2026-11-21",
-          "value": 44.74
-        },
         {
           "date": "2026-11-22",
           "value": 45.56
@@ -189,26 +185,79 @@
           "value": 44.98
         },
         {
-          "date": "2026-12-03",
-          "value": 45.09
+          "date": "2026-12-04",
+          "value": 55.08
+        },
+        {
+          "date": "2026-12-04",
+          "value": 51.86
         }
       ],
       "source": "CoinGecko (computed 30d rolling volatility)",
-      "timestamp": "2026-12-03T05:51:28+00:00"
+      "timestamp": "2026-12-04T06:32:18+00:00"
     },
     "etf_flows": {
-      "value": "Unavailable",
-      "reason": "Could not retrieve Farside data",
+      "label": "BTC ETF net flows ($M)",
+      "series": [
+        {
+          "date": "16 Nov 2026",
+          "value": 7.9
+        },
+        {
+          "date": "17 Nov 2026",
+          "value": -239.9
+        },
+        {
+          "date": "18 Nov 2026",
+          "value": -306.5
+        },
+        {
+          "date": "19 Nov 2026",
+          "value": -582.3
+        },
+        {
+          "date": "20 Nov 2026",
+          "value": -669.2
+        },
+        {
+          "date": "23 Nov 2026",
+          "value": -569.7
+        },
+        {
+          "date": "24 Nov 2026",
+          "value": -231.4
+        },
+        {
+          "date": "25 Nov 2026",
+          "value": -453.0
+        },
+        {
+          "date": "27 Nov 2026",
+          "value": -389.0
+        },
+        {
+          "date": "30 Nov 2026",
+          "value": -423.5
+        },
+        {
+          "date": "01 Dec 2026",
+          "value": -314.4
+        },
+        {
+          "date": "02 Dec 2026",
+          "value": 190.2
+        },
+        {
+          "date": "03 Dec 2026",
+          "value": -715.6
+        }
+      ],
       "source": "Farside Investors (via r.jina.ai when blocked)",
-      "timestamp": "2026-12-03T05:51:29+00:00"
+      "timestamp": "2026-12-04T06:32:19+00:00"
     },
     "halving_cycle": {
       "label": "Months post-halving",
       "series": [
-        {
-          "date": "2026-11-20",
-          "value": 31.02
-        },
         {
           "date": "2026-11-21",
           "value": 31.05
@@ -260,10 +309,14 @@
         {
           "date": "2026-12-03",
           "value": 31.44
+        },
+        {
+          "date": "2026-12-04",
+          "value": 31.48
         }
       ],
       "source": "Computed from 2024-04-20",
-      "timestamp": "2026-12-03T05:51:29+00:00"
+      "timestamp": "2026-12-04T06:32:19+00:00"
     },
     "dominance": {
       "series": null,
