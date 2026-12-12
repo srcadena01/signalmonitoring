@@ -1,42 +1,42 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-11T21:32:42+00:00",
+  "generated_at": "2026-12-12T11:34:55+00:00",
   "signals": {
     "etf_flows": {
-      "value": "$-40.8M",
-      "trend": "as of 10 Dec 2026",
+      "value": "$-197.2M",
+      "trend": "as of 11 Dec 2026",
       "source": "Farside Investors (https://farside.co.uk/btc/, via r.jina.ai when blocked)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     },
     "halving_cycle": {
       "value": "31.7 months post-halving",
       "trend": "66% through historical avg cycle length",
       "source": "Computed from known halving date 2024-04-20 (next estimated ~2028-04-20)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     },
     "dxy": {
-      "value": 105.487,
-      "trend": "+0.81% vs prior close",
+      "value": 105.493,
+      "trend": "+0.82% vs prior close",
       "source": "Yahoo Finance (https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     },
     "dominance": {
-      "value": 54.07,
+      "value": 54.38,
       "trend": null,
       "source": "CoinGecko (https://api.coingecko.com/api/v3/global)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     },
     "funding_rate": {
       "value": "Unavailable",
       "reason": "COINGLASS_API_KEY not set",
       "source": "Coinglass (https://open-api-v4.coinglass.com)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     },
     "volatility_30d": {
-      "value": 82.68,
+      "value": 83.22,
       "trend": "30-day window, annualized",
       "source": "CoinGecko (market_chart, 30d)",
-      "timestamp": "2026-12-11T21:32:42+00:00"
+      "timestamp": "2026-12-12T11:34:55+00:00"
     }
   }
 }
