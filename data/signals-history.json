@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-18T20:52:49+00:00",
+  "generated_at": "2026-12-18T23:59:04+00:00",
   "window_days": 14,
   "history": {
     "price": {
@@ -64,11 +64,11 @@
         },
         {
           "date": "2026-12-18",
-          "value": 45503.12
+          "value": 45733.39
         }
       ],
       "source": "CoinGecko (market_chart, 14d)",
-      "timestamp": "2026-12-18T20:52:48+00:00"
+      "timestamp": "2026-12-18T23:59:03+00:00"
     },
     "dxy": {
       "label": "DXY (US Dollar Index)",
@@ -127,11 +127,11 @@
         },
         {
           "date": "2026-12-18",
-          "value": 106.351
+          "value": 106.441
         }
       ],
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "timestamp": "2026-12-18T20:52:48+00:00"
+      "timestamp": "2026-12-18T23:59:03+00:00"
     },
     "volatility_30d": {
       "label": "BTC 30d realized volatility (%)",
@@ -190,19 +190,15 @@
         },
         {
           "date": "2026-12-18",
-          "value": 82.7
+          "value": 82.92
         }
       ],
       "source": "CoinGecko (computed 30d rolling volatility)",
-      "timestamp": "2026-12-18T20:52:48+00:00"
+      "timestamp": "2026-12-18T23:59:03+00:00"
     },
     "etf_flows": {
       "label": "BTC ETF net flows ($M)",
       "series": [
-        {
-          "date": "30 Nov 2026",
-          "value": -423.5
-        },
         {
           "date": "01 Dec 2026",
           "value": -314.4
@@ -254,10 +250,14 @@
         {
           "date": "17 Dec 2026",
           "value": -89.4
+        },
+        {
+          "date": "18 Dec 2026",
+          "value": 0.0
         }
       ],
       "source": "Farside Investors (via r.jina.ai when blocked)",
-      "timestamp": "2026-12-18T20:52:49+00:00"
+      "timestamp": "2026-12-18T23:59:04+00:00"
     },
     "halving_cycle": {
       "label": "Months post-halving",
@@ -320,7 +320,7 @@
         }
       ],
       "source": "Computed from 2024-04-20",
-      "timestamp": "2026-12-18T20:52:49+00:00"
+      "timestamp": "2026-12-18T23:59:04+00:00"
     },
     "dominance": {
       "series": null,
