@@ -1,15 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-29T23:59:29+00:00",
+  "generated_at": "2026-12-30T05:18:06+00:00",
   "window_days": 14,
   "history": {
     "price": {
       "label": "BTC price (USD)",
       "series": [
-        {
-          "date": "2026-12-16",
-          "value": 44252.25
-        },
         {
           "date": "2026-12-17",
           "value": 43997.73
@@ -63,20 +59,20 @@
           "value": 48988.81
         },
         {
-          "date": "2026-12-29",
-          "value": 48033.35
+          "date": "2026-12-30",
+          "value": 48039.53
+        },
+        {
+          "date": "2026-12-30",
+          "value": 48658.78
         }
       ],
       "source": "CoinGecko (market_chart, 14d)",
-      "timestamp": "2026-12-29T23:59:28+00:00"
+      "timestamp": "2026-12-30T05:18:05+00:00"
     },
     "dxy": {
       "label": "DXY (US Dollar Index)",
       "series": [
-        {
-          "date": "2026-12-09",
-          "value": 104.65
-        },
         {
           "date": "2026-12-10",
           "value": 105.67
@@ -127,19 +123,19 @@
         },
         {
           "date": "2026-12-29",
-          "value": 106.772
+          "value": 106.81
+        },
+        {
+          "date": "2026-12-30",
+          "value": 106.766
         }
       ],
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "timestamp": "2026-12-29T23:59:28+00:00"
+      "timestamp": "2026-12-30T05:18:05+00:00"
     },
     "volatility_30d": {
       "label": "BTC 30d realized volatility (%)",
       "series": [
-        {
-          "date": "2026-12-17",
-          "value": 81.87
-        },
         {
           "date": "2026-12-18",
           "value": 82.41
@@ -189,20 +185,20 @@
           "value": 88.01
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "value": 87.95
+        },
+        {
+          "date": "2026-12-30",
+          "value": 88.2
         }
       ],
       "source": "CoinGecko (computed 30d rolling volatility)",
-      "timestamp": "2026-12-29T23:59:28+00:00"
+      "timestamp": "2026-12-30T05:18:05+00:00"
     },
     "etf_flows": {
       "label": "BTC ETF net flows ($M)",
       "series": [
-        {
-          "date": "10 Dec 2026",
-          "value": -40.8
-        },
         {
           "date": "11 Dec 2026",
           "value": -197.2
@@ -246,18 +242,18 @@
         {
           "date": "28 Dec 2026",
           "value": 147.8
+        },
+        {
+          "date": "29 Dec 2026",
+          "value": -12.7
         }
       ],
       "source": "Farside Investors (via r.jina.ai when blocked)",
-      "timestamp": "2026-12-29T23:59:29+00:00"
+      "timestamp": "2026-12-30T05:18:06+00:00"
     },
     "halving_cycle": {
       "label": "Months post-halving",
       "series": [
-        {
-          "date": "2026-12-16",
-          "value": 31.87
-        },
         {
           "date": "2026-12-17",
           "value": 31.9
@@ -309,10 +305,14 @@
         {
           "date": "2026-12-29",
           "value": 32.3
+        },
+        {
+          "date": "2026-12-30",
+          "value": 32.33
         }
       ],
       "source": "Computed from 2024-04-20",
-      "timestamp": "2026-12-29T23:59:29+00:00"
+      "timestamp": "2026-12-30T05:18:06+00:00"
     },
     "dominance": {
       "series": null,
