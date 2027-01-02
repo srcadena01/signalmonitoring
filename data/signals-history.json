@@ -1,15 +1,11 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-01T19:22:02+00:00",
+  "generated_at": "2027-01-02T00:58:20+00:00",
   "window_days": 14,
   "history": {
     "price": {
       "label": "BTC price (USD)",
       "series": [
-        {
-          "date": "2026-12-19",
-          "value": 45715.36
-        },
         {
           "date": "2026-12-20",
           "value": 47042.9
@@ -63,12 +59,16 @@
           "value": 49330.54
         },
         {
-          "date": "2027-01-01",
-          "value": 49024.41
+          "date": "2027-01-02",
+          "value": 47342.68
+        },
+        {
+          "date": "2027-01-02",
+          "value": 46769.22
         }
       ],
       "source": "CoinGecko (market_chart, 14d)",
-      "timestamp": "2027-01-01T19:22:00+00:00"
+      "timestamp": "2027-01-02T00:58:19+00:00"
     },
     "dxy": {
       "label": "DXY (US Dollar Index)",
@@ -131,15 +131,11 @@
         }
       ],
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "timestamp": "2027-01-01T19:22:00+00:00"
+      "timestamp": "2027-01-02T00:58:19+00:00"
     },
     "volatility_30d": {
       "label": "BTC 30d realized volatility (%)",
       "series": [
-        {
-          "date": "2026-12-20",
-          "value": 83.94
-        },
         {
           "date": "2026-12-21",
           "value": 82.59
@@ -189,12 +185,16 @@
           "value": 89.43
         },
         {
-          "date": "2027-01-01",
-          "value": 89.4
+          "date": "2027-01-02",
+          "value": 90.24
+        },
+        {
+          "date": "2027-01-02",
+          "value": 83.42
         }
       ],
       "source": "CoinGecko (computed 30d rolling volatility)",
-      "timestamp": "2027-01-01T19:22:00+00:00"
+      "timestamp": "2027-01-02T00:58:19+00:00"
     },
     "etf_flows": {
       "label": "BTC ETF net flows ($M)",
@@ -253,15 +253,11 @@
         }
       ],
       "source": "Farside Investors (via r.jina.ai when blocked)",
-      "timestamp": "2027-01-01T19:22:02+00:00"
+      "timestamp": "2027-01-02T00:58:20+00:00"
     },
     "halving_cycle": {
       "label": "Months post-halving",
       "series": [
-        {
-          "date": "2026-12-19",
-          "value": 31.97
-        },
         {
           "date": "2026-12-20",
           "value": 32.0
@@ -313,10 +309,14 @@
         {
           "date": "2027-01-01",
           "value": 32.39
+        },
+        {
+          "date": "2027-01-02",
+          "value": 32.43
         }
       ],
       "source": "Computed from 2024-04-20",
-      "timestamp": "2027-01-01T19:22:02+00:00"
+      "timestamp": "2027-01-02T00:58:20+00:00"
     },
     "dominance": {
       "series": null,
