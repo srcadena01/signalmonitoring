@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-02T00:58:20+00:00",
+  "generated_at": "2027-01-02T07:29:56+00:00",
   "window_days": 14,
   "history": {
     "price": {
@@ -64,11 +64,11 @@
         },
         {
           "date": "2027-01-02",
-          "value": 46769.22
+          "value": 46953.08
         }
       ],
       "source": "CoinGecko (market_chart, 14d)",
-      "timestamp": "2027-01-02T00:58:19+00:00"
+      "timestamp": "2027-01-02T07:29:55+00:00"
     },
     "dxy": {
       "label": "DXY (US Dollar Index)",
@@ -131,129 +131,19 @@
         }
       ],
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "timestamp": "2027-01-02T00:58:19+00:00"
+      "timestamp": "2027-01-02T07:29:55+00:00"
     },
     "volatility_30d": {
-      "label": "BTC 30d realized volatility (%)",
-      "series": [
-        {
-          "date": "2026-12-21",
-          "value": 82.59
-        },
-        {
-          "date": "2026-12-22",
-          "value": 82.31
-        },
-        {
-          "date": "2026-12-23",
-          "value": 86.05
-        },
-        {
-          "date": "2026-12-24",
-          "value": 86.13
-        },
-        {
-          "date": "2026-12-25",
-          "value": 87.97
-        },
-        {
-          "date": "2026-12-26",
-          "value": 88.05
-        },
-        {
-          "date": "2026-12-27",
-          "value": 88.02
-        },
-        {
-          "date": "2026-12-28",
-          "value": 88.02
-        },
-        {
-          "date": "2026-12-29",
-          "value": 88.01
-        },
-        {
-          "date": "2026-12-30",
-          "value": 87.95
-        },
-        {
-          "date": "2026-12-31",
-          "value": 89.42
-        },
-        {
-          "date": "2027-01-01",
-          "value": 89.43
-        },
-        {
-          "date": "2027-01-02",
-          "value": 90.24
-        },
-        {
-          "date": "2027-01-02",
-          "value": 83.42
-        }
-      ],
+      "value": "Unavailable",
+      "reason": "HTTP Error 429: Too Many Requests",
       "source": "CoinGecko (computed 30d rolling volatility)",
-      "timestamp": "2027-01-02T00:58:19+00:00"
+      "timestamp": "2027-01-02T07:29:55+00:00"
     },
     "etf_flows": {
-      "label": "BTC ETF net flows ($M)",
-      "series": [
-        {
-          "date": "14 Dec 2026",
-          "value": -293.2
-        },
-        {
-          "date": "15 Dec 2026",
-          "value": -250.8
-        },
-        {
-          "date": "16 Dec 2026",
-          "value": -281.6
-        },
-        {
-          "date": "17 Dec 2026",
-          "value": -89.4
-        },
-        {
-          "date": "18 Dec 2026",
-          "value": 12.6
-        },
-        {
-          "date": "21 Dec 2026",
-          "value": -216.6
-        },
-        {
-          "date": "22 Dec 2026",
-          "value": -77.3
-        },
-        {
-          "date": "23 Dec 2026",
-          "value": 19.8
-        },
-        {
-          "date": "24 Dec 2026",
-          "value": 281.7
-        },
-        {
-          "date": "28 Dec 2026",
-          "value": 147.8
-        },
-        {
-          "date": "29 Dec 2026",
-          "value": -12.7
-        },
-        {
-          "date": "30 Dec 2026",
-          "value": 53.2
-        },
-        {
-          "date": "31 Dec 2026",
-          "value": -32.4
-        }
-      ],
+      "value": "Unavailable",
+      "reason": "Could not retrieve Farside data",
       "source": "Farside Investors (via r.jina.ai when blocked)",
-      "timestamp": "2027-01-02T00:58:20+00:00"
+      "timestamp": "2027-01-02T07:29:56+00:00"
     },
     "halving_cycle": {
       "label": "Months post-halving",
@@ -316,7 +206,7 @@
         }
       ],
       "source": "Computed from 2024-04-20",
-      "timestamp": "2027-01-02T00:58:20+00:00"
+      "timestamp": "2027-01-02T07:29:56+00:00"
     },
     "dominance": {
       "series": null,
